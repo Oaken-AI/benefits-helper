@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FILES = ["SKILL.md", "LICENSE", "assets/claim-rules.json", "assets/profile-template.md", "references/rules.md",
-         "assets/time-table.json", "scripts/find_claims.py", "scripts/make_vcard.py", "scripts/time_saved.py"]
+         "assets/memory-template.md", "assets/time-table.json", "scripts/find_claims.py", "scripts/make_vcard.py", "scripts/time_saved.py"]
 
 
 def data(name):

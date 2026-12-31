@@ -29,3 +29,15 @@ def test_vcard(tmp_path):
 def test_cli(tmp_path):
     p=tmp_path/"x.csv"; p.write_text("Date,Merchant,Amount\n2027-01-02,Smith Dental,-60\n")
     r=subprocess.run([sys.executable,K/"scripts/find_claims.py",p,"--start","2027-01-01","--have","hsa"],capture_output=True,text=True); assert "$60.00  Smith Dental" in r.stdout,r
+
+
+def test_memory_is_never_committed_and_keeps_its_privacy_rules():
+    """People share this folder. A memory file saved here by mistake must stay out of git, and must not hold IDs."""
+    import subprocess
+    root = Path(__file__).resolve().parents[1]
+    for f in ("benefits-memory.md", "benefits-profile.md", "time-saved.json"):
+        assert subprocess.run(["git", "check-ignore", "-q", f], cwd=root).returncode == 0, f
+    memory = (root / "assets/memory-template.md").read_text(encoding="utf-8")
+    assert "No passwords, Social Security numbers" in memory
+    for part in ("Next up", "Files", "Decisions", "Claims", "Calls"):
+        assert "## " + part in memory

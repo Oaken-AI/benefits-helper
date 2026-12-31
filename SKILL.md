@@ -1,6 +1,6 @@
 ---
 name: benefits-helper
-description: Helps a person use their US workplace benefits - HSA, FSA, dependent care FSA, medical, dental, vision and other insurance. Use when the user asks where to go for a benefit, whether an expense or receipt can be reimbursed, how or when to file a claim, what to ask before a procedure, what they are enrolled in, how to choose during open enrollment, or wants a benefits summary, a contacts file for their phone, or their bank export checked for reimbursable expenses.
+description: Helps a person use their US workplace benefits - HSA, FSA, dependent care FSA, medical, dental, vision and other insurance. Use when the user asks where to go for a benefit, what was decided, filed or said on a call before, whether an expense or receipt can be reimbursed, how or when to file a claim, what to ask before a procedure, what they are enrolled in, how to choose during open enrollment, or wants a benefits summary, a contacts file for their phone, or their bank export checked for reimbursable expenses.
 ---
 
 # Benefits helper
@@ -26,6 +26,19 @@ Look for `benefits-profile.md` in the folder the user works in, or ask where the
 3. Show the user the result and what is missing.
 
 Keep the profile outside this skill's folder, so the skill can be shared without personal data. A new plan year needs new papers: do not carry last year's answers over.
+
+## Living memory
+
+`benefits-memory.md`, next to the profile, holds what the papers do not: files, decisions, claims, calls and what comes next. Offer it during setup and make it from [assets/memory-template.md](assets/memory-template.md) when the user agrees.
+
+- **Read it first**, with the profile, in every new conversation. Mention what is overdue or due within 30 days, once and briefly.
+- **Update it in the same turn** when the user adds a paper, decides something, files a claim, gets paid or denied, or reports a call. Say in one line what was saved.
+- Save what the user said or a paper shows, with its date. A guess or a suggestion of yours is not a decision.
+- For a file, save where it is and what it answers, not a copy. Before relying on an entry, check that the file is still there and is for the right plan year.
+- When something changes, mark the old entry "replaced" with the date. Look for an existing entry before adding one.
+- Leave out ID and account numbers and health details; "surgery, January 5" is enough. Note a call's reference number.
+- "What do you remember?": show it. "Forget that": remove it, and say so. The user can edit the file by hand; the file wins over your recollection.
+- New plan year: start new papers and a new profile. Keep decisions, unpaid claims and saved HSA receipts.
 
 ## Tasks
 

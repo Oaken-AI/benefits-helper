@@ -37,6 +37,10 @@ The files are built from this repo and come out the same every time. Build them 
 python tools/build_downloads.py dist
 ```
 
+## It remembers
+
+If you want, it keeps a memory file next to your benefits profile: where your papers are, what you decided and why, which claims are filed or paid, who you called and what they said, and what is due next. It is plain text on your computer that you can read, edit or delete. In assistants that cannot save files, such as a chat window, it gives you the updated page to save and bring back.
+
 ## Time saved, and a coffee
 
 After a task it says how much time it probably saved you, for example "about 12 minutes", and now and then the total. These are estimates from the small table in `assets/time-table.json`, with your own minute per task taken off. You can change the table.
