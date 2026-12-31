@@ -1,6 +1,6 @@
 # benefits-helper
 
-A Claude skill that helps people use their US workplace benefits: HSA, FSA, dependent care FSA, medical, dental, vision and other insurance. It works from the person's own plan papers, for any employer.
+A skill for AI assistants that helps people use their US workplace benefits: HSA, FSA, dependent care FSA, medical, dental, vision and other insurance. It works from the person's own plan papers, for any employer.
 
 Ask it things like:
 - Where do I go for HSA stuff?
@@ -11,11 +11,27 @@ Ask it things like:
 
 ## Install
 
-Claude Code: put this folder at `~/.claude/skills/benefits-helper`.
+| Assistant | Download | Where it goes |
+|---|---|---|
+| Claude app | `benefits-helper.zip` | Customize > Skills > + > Create skill > Upload a skill |
+| Claude Code | `benefits-helper.zip` | Unzip into `~/.claude/skills/` |
+| Codex, GitHub Copilot, Cursor, Gemini CLI | `benefits-helper.zip` | Unzip into `~/.agents/skills/` |
+| Gemini app (web, Mac) | `benefits-helper-gemini.zip` | Customize > Skills > Create > Upload |
+| ChatGPT | `benefits-helper-instructions.md` | Paste into the instructions of a project or custom GPT |
+| Microsoft 365 Copilot | `benefits-helper-instructions.md` | Paste into the instructions of an agent |
+| Anything else | `benefits-helper-instructions.md` | Paste as the first message |
 
-Claude app: zip the folder and upload it as a skill in the settings.
+The skill format is the same open one everywhere. The pasted version has the same rules without the two tools. Menus change; if a step does not match, search that product's help for "skills".
 
-Then say "set up my benefits". It asks for your benefit guide and enrollment summary and makes a profile. Keep the profile outside this folder.
+Then say "set up my benefits" and add your benefit guide and enrollment summary. Keep the profile it makes outside this folder.
+
+## Check your download
+
+The files are built from this repo and come out the same every time. Build them and compare with `SHA256SUMS.txt`:
+
+```bash
+python tools/build_downloads.py dist
+```
 
 ## The two tools
 
@@ -39,3 +55,5 @@ uv run --no-project --with pytest --with vobject python -m pytest -q tests
 ```
 
 General information, not tax, legal or medical advice. The plan documents and the IRS decide.
+
+MIT license.

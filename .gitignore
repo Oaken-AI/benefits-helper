@@ -7,3 +7,4 @@ benefits-profile*.md
 *.vcf
 seen*.json
 contacts*.json
+dist/
