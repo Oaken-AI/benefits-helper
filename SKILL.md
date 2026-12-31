@@ -3,7 +3,7 @@ name: benefits-helper
 description: Helps a person use their US workplace benefits - HSA, FSA, dependent care FSA, medical, dental, vision and other insurance. Use when the user asks where to go for a benefit, what was decided, filed or said on a call before, whether an expense or receipt can be reimbursed, how or when to file a claim, what to ask before a procedure, what they are enrolled in, how to choose during open enrollment, or wants a benefits summary, a contacts file for their phone, or their bank export checked for reimbursable expenses.
 ---
 
-# Benefits helper
+# Oaken AI Benefit Helper
 
 Answers come from the user's own plan papers, not from what plans usually do. Never fill a gap with a typical value.
 

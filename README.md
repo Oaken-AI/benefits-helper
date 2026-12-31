@@ -1,8 +1,8 @@
-<p align="center"><a href="https://oakenai.tech/tools/benefits-helper"><img src="docs/banner.png" alt="Benefits Helper: get your benefits money back without the headache. Free AI help with your HSA, FSA and insurance."></a></p>
+<p align="center"><a href="https://oakenai.tech/tools/benefits-helper"><img src="docs/banner.png" alt="Oaken AI Benefit Helper: get your benefits money back without the headache. Free AI help with your HSA, FSA and insurance."></a></p>
 
 # Get your benefits money back without the headache
 
-Benefits Helper turns the AI assistant you already use into a helper for your HSA, FSA, medical, dental, vision and other work benefits. Give it your plan papers once, then ask in plain English. It is free, and it works with any US employer's plan.
+Oaken AI Benefit Helper turns the AI assistant you already use into a helper for your HSA, FSA, medical, dental, vision and other work benefits. Give it your plan papers once, then ask in plain English. It is free, and it works with any US employer's plan.
 
 ### [Download it free](https://oakenai.tech/tools/benefits-helper) · [Buy the creator a coffee](https://donate.stripe.com/14A28t2PV1ys7kb6W953O02)
 
