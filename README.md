@@ -1,74 +1,65 @@
-<img src="docs/logo.svg" alt="" width="96">
+<p align="center"><a href="https://oakenai.tech/tools/benefits-helper"><img src="docs/banner.png" alt="Benefits Helper: get your benefits money back without the headache. Free AI help with your HSA, FSA and insurance."></a></p>
 
-# benefits-helper
+# Get your benefits money back without the headache
 
-A skill for AI assistants that helps people use their US workplace benefits: HSA, FSA, dependent care FSA, medical, dental, vision and other insurance. It works from the person's own plan papers, for any employer.
+Benefits Helper turns the AI assistant you already use into a helper for your HSA, FSA, medical, dental, vision and other work benefits. Give it your plan papers once, then ask in plain English. It is free, and it works with any US employer's plan.
 
-**[Website and downloads](https://oakenai.tech/tools/benefits-helper)** · **[Buy the creator a coffee](https://donate.stripe.com/14A28t2PV1ys7kb6W953O02)** · [More free AI tools](https://oakenai.tech/tools)
+### [Download it free](https://oakenai.tech/tools/benefits-helper) · [Buy the creator a coffee](https://donate.stripe.com/14A28t2PV1ys7kb6W953O02)
 
-Ask it things like:
+## Why I built this
+
+<img src="docs/ben.png" alt="Benjamin M. Brown" width="120" align="left" hspace="16">
+
+> "I built this because it seems to be a neverending headache/time suck to process documents, look up my benefits, make claims, etc. I used it so far and this week it's likely saved me 15 hrs of tracking stuff down and getting it organized. Making it public is my contribution back to the world. I hope we all save a ton of time!"
+>
+> **[Benjamin M. Brown](https://www.linkedin.com/in/benjaminmichaelbrown)**
+
+<br clear="left">
+
+## What you can ask
+
+<img src="docs/example.png" alt="Example conversation: the user asks if a dentist receipt can be paid back, and the assistant says likely yes, which papers are needed and where to claim.">
+
 - Where do I go for HSA stuff?
 - Can I get this receipt paid back, and what do I need?
 - Check this month's bank export for anything I can claim.
 - What should I ask before my child's procedure?
-- Make a contacts file with all my benefits companies for my phone.
+- Put all my benefits contacts on my phone.
+- Which plan should I choose this year?
 
-## Install
+## Get started
 
-| Assistant | Download | Where it goes |
+**1. Download the file for your assistant.**
+
+| You use | Download | Then |
 |---|---|---|
-| Claude app | [benefits-helper.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper.zip) | Customize > Skills > + > Create skill > Upload a skill |
-| Claude Code | [benefits-helper.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper.zip) | Unzip into `~/.claude/skills/` |
-| Codex, GitHub Copilot, Cursor, Gemini CLI | [benefits-helper.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper.zip) | Unzip into `~/.agents/skills/` |
-| Gemini app (web, Mac) | [benefits-helper-gemini.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper-gemini.zip) | Customize > Skills > Create > Upload |
-| ChatGPT | [benefits-helper-instructions.md](https://oakenai.tech/downloads/benefits-helper/benefits-helper-instructions.md) | Paste into the instructions of a project or custom GPT |
-| Microsoft 365 Copilot | [benefits-helper-instructions.md](https://oakenai.tech/downloads/benefits-helper/benefits-helper-instructions.md) | Paste into the instructions of an agent |
-| Anything else | [benefits-helper-instructions.md](https://oakenai.tech/downloads/benefits-helper/benefits-helper-instructions.md) | Paste as the first message |
+| Claude | [benefits-helper.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper.zip) | Customize > Skills > + > Create skill > Upload a skill |
+| Gemini (web or Mac) | [benefits-helper-gemini.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper-gemini.zip) | Customize > Skills > Create > Upload |
+| ChatGPT | [benefits-helper-instructions.md](https://oakenai.tech/downloads/benefits-helper/benefits-helper-instructions.md) | Paste the text into the instructions of a project |
+| Microsoft 365 Copilot | [benefits-helper-instructions.md](https://oakenai.tech/downloads/benefits-helper/benefits-helper-instructions.md) | Paste the text into the instructions of an agent |
+| Something else | [benefits-helper-instructions.md](https://oakenai.tech/downloads/benefits-helper/benefits-helper-instructions.md) | Paste the text as your first message |
 
-The skill format is the same open one everywhere. The pasted version has the same rules without the tools. Menus change; if a step does not match, search that product's help for "skills".
+Menus change. If a step does not match, search that product's help for "skills".
 
-Then say "set up my benefits" and add your benefit guide and enrollment summary. Keep the profile it makes outside this folder.
+**2. Collect your papers:** this year's benefit guide and your enrollment summary. Remove Social Security, member and account numbers first.
 
-## Check your download
+**3. Say "set up my benefits"** and add the papers. Then start asking.
 
-The files are built from this repo and come out the same every time. Build them and compare with `SHA256SUMS.txt`:
+## What it does for you
 
-```bash
-python tools/build_downloads.py dist
-```
+- **Answers from your own papers**, and says where each answer came from. If the papers do not say, it tells you who to ask.
+- **Remembers, if you want.** One text file holds where your papers are, what you decided, your claims, your calls and what is due next. You can read, edit or delete it.
+- **Tells you how much time it probably saved.** Now and then it asks if you want to buy the creator a coffee. Say "no coffee reminders" and it stops.
 
-## It remembers
+## Your privacy
 
-If you want, it keeps a memory file next to your benefits profile: where your papers are, what you decided and why, which claims are filed or paid, who you called and what they said, and what is due next. It is plain text on your computer that you can read, edit or delete. In assistants that cannot save files, such as a chat window, it gives you the updated page to save and bring back.
+- The skill sends nothing to us. Your papers go only to the AI assistant you choose, so check its data settings.
+- Keep passwords, Social Security numbers and member IDs out of the chat.
+- Check that your employer allows its benefit guide in an AI tool.
+- It does not file claims by itself. It gets a claim ready, and nothing goes out without your yes.
 
-## Time saved, and a coffee
+General information, not tax, legal or medical advice. Your plan and the IRS decide. Oaken AI is a business, not a charity, so a coffee is not tax-deductible.
 
-After a task it says how much time it probably saved you, for example "about 12 minutes", and now and then the total. These are estimates from the small table in `assets/time-table.json`, with your own minute per task taken off. You can change the table.
+---
 
-At 5, 15 and 40 hours saved, then every 40 more, and at most once a month, it asks if you want to buy the creator a coffee, with a [Stripe link](https://donate.stripe.com/14A28t2PV1ys7kb6W953O02). It is optional and not tax-deductible. Say "no coffee reminders" and it stops, or "stop counting" to turn all of it off. The count stays in a file on your computer; nothing is sent to us.
-
-## The tools
-
-Python 3.9 or newer, no extra packages. They work on your computer and send nothing out.
-
-```bash
-python scripts/find_claims.py export.csv --start 2027-01-01 --have hsa,dcfsa,medical,dental,vision
-python scripts/make_vcard.py contacts.json benefits-contacts.vcf
-python scripts/time_saved.py show time-saved.json
-```
-
-`find_claims.py` reads a bank or card export and lists expenses that a benefit may pay back. The matching rules are in `assets/claim-rules.json`: first match wins, `skip` means never. It suggests only; check each one.
-
-## Privacy
-
-No passwords, Social Security numbers or member IDs belong in the profile or in a chat. Check that your employer allows its benefit guide in an AI tool. The skill never files a claim without your yes for that claim.
-
-## Tests
-
-```bash
-uv run --no-project --with pytest --with vobject python -m pytest -q tests
-```
-
-General information, not tax, legal or medical advice. The plan documents and the IRS decide.
-
-MIT license.
+Using Claude Code, Codex, GitHub Copilot, Cursor or Gemini CLI? Unzip [benefits-helper.zip](https://oakenai.tech/downloads/benefits-helper/benefits-helper.zip) into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (the others). Source checks, scripts and tests: [For developers](docs/FOR-DEVELOPERS.md). [MIT license](LICENSE).
