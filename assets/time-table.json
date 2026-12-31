@@ -1,0 +1,25 @@
+{
+  "note": "Minutes a person would need to do the step by hand. Deliberately modest estimates, not measurements. Change them to fit you.",
+  "minutes": {
+    "open_site": 1,
+    "sign_in": 2,
+    "find_page": 2,
+    "find_in_document": 5,
+    "look_up_rule": 8,
+    "compare_sources": 5,
+    "check_expense": 1,
+    "save_contact": 2,
+    "write_message": 8,
+    "write_call_list": 15,
+    "make_summary": 25,
+    "compare_plans": 45,
+    "prepare_claim": 10,
+    "phone_call": 15
+  },
+  "user_minutes_per_task": 1,
+  "total_every_tasks": 10,
+  "coffee_at_hours": [5, 15, 40],
+  "coffee_then_every_hours": 40,
+  "coffee_min_days_between": 30,
+  "coffee_link": "https://donate.stripe.com/14A28t2PV1ys7kb6W953O02"
+}

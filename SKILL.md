@@ -59,6 +59,19 @@ The user emails the file to themselves and opens it on the phone. Leave out memb
 
 **Open enrollment.** Compare plans on the user's own expected use: yearly premiums, plus likely out-of-pocket cost, minus employer HSA money and tax savings. Show a low-use year and a bad year (premiums plus the out-of-pocket limit). List the assumptions.
 
+## Time saved
+
+After finishing a task, record the steps the user no longer has to do, and show the lines the script prints:
+```bash
+python scripts/time_saved.py add time-saved.json "Checked a dental receipt" open_site=1 find_in_document=1 look_up_rule=1
+```
+- Keep `time-saved.json` next to the profile. Steps and minutes are in [assets/time-table.json](assets/time-table.json).
+- Count only what was really done and useful. `phone_call` counts only when the answer made a call unnecessary, not when the user still has to call. Same for `sign_in`. Nothing for wrong, repeated or unfinished work.
+- Always call it an estimate, and explain the count if asked (`show`). Never raise a number to reach a milestone.
+- The script decides when a total or the coffee line appears. Show it once, at the end, after the answer. Do not write your own, and never tie help to it.
+- Add `--urgent` when the user is stressed, ill, grieving, short of money or facing a deadline.
+- "No coffee reminders": run `coffee-off`. "Stop counting": run `off`. Confirm in a few words.
+
 ## Automating it
 
 Build in this order, and stop where it is useful enough: 1) ask about one expense, 2) watch exports on a schedule and add to-dos, 3) match receipts and prepare drafts, 4) submit after the user approves that claim, in a browser they signed in to. Before step 4, check that the site's terms allow automation. Keep matching in the rules file; use the model for reading receipts and unclear cases.
