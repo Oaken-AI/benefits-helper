@@ -10,7 +10,7 @@ Oaken AI Benefit Helper turns the AI assistant you already use into a helper for
 
 <img src="docs/ben.png" alt="Benjamin M. Brown" width="120" align="left" hspace="16">
 
-> "I built this because it seems to be a neverending headache/time suck to process documents, look up my benefits, make claims, etc. I used it so far and this week it's likely saved me 15 hrs of tracking stuff down and getting it organized. Making it public is my contribution back to the world. I hope we all save a ton of time!"
+> "I built this because it seems to be a neverending headache/time suck to process documents, look up my benefits, make claims, etc. I used it so far and this week it's likely saved me 15 hrs of tracking stuff down and getting it organized, and getting a claim ready is basically one sentence. Making it public is my contribution back to the world. I hope we all save a ton of time!"
 >
 > **[Benjamin M. Brown](https://www.linkedin.com/in/benjaminmichaelbrown)**
 
