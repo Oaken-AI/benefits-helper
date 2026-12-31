@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+# personal data never belongs in this repo
+benefits-profile*.md
+*.csv
+*.vcf
+seen*.json
+contacts*.json

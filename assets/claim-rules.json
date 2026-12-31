@@ -1,0 +1,24 @@
+{
+  "benefits": {
+    "medical": {"name": "medical insurance", "link": ""},
+    "dental": {"name": "dental insurance", "link": ""},
+    "vision": {"name": "vision insurance", "link": ""},
+    "hsa": {"name": "HSA", "link": ""},
+    "fsa": {"name": "health FSA", "link": ""},
+    "dcfsa": {"name": "dependent care FSA", "link": ""}
+  },
+  "rules": [
+    {"name": "Never claimable", "merchant": "supplement|vitamin|sport ?clips|great clips|hair ?cut|barber", "skip": true},
+    {"name": "Gym", "merchant": "fitness|\\bgym\\b|health club|crossfit", "skip": true},
+    {"name": "HSA or FSA store", "merchant": "(hsa|fsa) ?store", "benefits": ["hsa", "fsa"], "check": "skip it if it was paid with the HSA or FSA card"},
+    {"name": "Child care", "merchant": "day ?care|child ?care|preschool|montessori|kindercare|bright horizons|day camp|after ?school", "benefits": ["dcfsa"], "check": "child under 13, and the care lets you work"},
+    {"name": "Dentist", "merchant": "dental|dentist|orthodon|endodon", "benefits": ["dental", "hsa", "fsa"]},
+    {"name": "Eye care", "merchant": "optic|optomet|ophthal|eye ?care|lenscrafters|warby|vision (center|source|works)|visionworks|1-?800 ?contacts", "benefits": ["vision", "hsa", "fsa"]},
+    {"name": "Pharmacy", "merchant": "pharmacy|walgreens|\\bcvs\\b|rite ?aid|express scripts|caremark", "benefits": ["hsa", "fsa"], "check": "only prescriptions and eligible health items on the receipt"},
+    {"name": "Medical", "merchant": "hospital|clinic|medical|physician|pediatric|anesth|radiolog|imaging|labcorp|quest diag|urgent care|dermatol|physical therapy|chiropract|counseling|\\bmd\\b", "benefits": ["medical", "hsa", "fsa"], "check": "it treats, diagnoses or prevents a medical condition"},
+    {"name": "Dentist", "category": "dentist|dental", "benefits": ["dental", "hsa", "fsa"]},
+    {"name": "Eye care", "category": "vision|eye ?care", "benefits": ["vision", "hsa", "fsa"]},
+    {"name": "Child care", "category": "child ?care|day ?care", "benefits": ["dcfsa"], "check": "child under 13, and the care lets you work"},
+    {"name": "Medical", "category": "medical|doctor|health ?care|pharmac", "benefits": ["medical", "hsa", "fsa"], "check": "it treats, diagnoses or prevents a medical condition"}
+  ]
+}
